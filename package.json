@@ -12,7 +12,7 @@
   "dependencies": {
     "@actions/core": "^1.10.1",
     "@actions/github": "^6.0.0",
-    "@level-ci/core": "^0.3.0-alpha-2ab1f1db1f77cb27d0f0ad4293ef7440c377c691"
+    "@level-ci/core": "^0.3.0-alpha-8a4756cf516d3b816a675076cb7dca9ef4ff20e3"
   },
   "devDependencies": {
     "@types/node": "^22.19.8",
